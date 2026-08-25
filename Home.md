@@ -1,4 +1,4 @@
-<p id="wiki-perex">**Booty** is a modern, lightweight, and highly customizable HTML/CSS/JS template built on the foundation of **Bootstrap 5**. It provides a clean starting point for developers who want to build responsive websites with ease, offering first-class support for popular PHP template engines.</p>
+<p id="wiki-perex">Modern, lightweight, and highly customizable HTML/CSS/JS template built on the foundation of <a href="https://getbootstrap.com/">Bootstrap 5</a>. It provides a clean starting point for developers who want to build responsive websites with ease, offering first-class support for popular PHP template engines.</p>
 
 ---
 
