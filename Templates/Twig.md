@@ -1,6 +1,5 @@
-# Twig Templates
-
-Booty comes with built-in support for the [Twig template engine](https://twig.symfony.com/), a flexible, fast, and secure template engine for PHP.
+<i id="wiki-icon">🪾</i>
+<p id="wiki-perex">Built-in support for the <a href="https://twig.symfony.com/">Twig template engine</a>, a flexible, fast, and secure template engine for PHP.</p>
 
 ## Layout File
 
