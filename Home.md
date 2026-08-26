@@ -1,53 +1,71 @@
-<i id="wiki-icon">🏠</i>
-<p id="wiki-perex">Modern, lightweight, and highly customizable HTML/CSS/JS template built on the foundation of <a href="https://getbootstrap.com/">Bootstrap 5</a>.</p>
+<i id="wiki-icon">🕹️</i>
+<p id="wiki-perex">How to use template.</p>
 
-It provides a clean starting point for developers who want to build responsive websites with ease, offering first-class support for popular PHP template engines.
+To use Booty in your project, you need to include the compiled CSS and JS files in your HTML.
 
-## 📥 Installation
+## Basic HTML Structure
 
-Get up and running in seconds using your favorite package manager.
+Here is a minimal example of how to structure your HTML page with Booty:
 
-### Node.js
-Install via npm to manage dependencies and use the SCSS source files in your build pipeline.
-```bash
-npm install @hermajan/booty
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Booty Website</title>
+    
+    <!-- Include Booty and Bootstrap styles -->
+    <link rel="stylesheet" href="path/to/booty/css/libraries.css">
+    <link rel="stylesheet" href="path/to/booty/css/booty.css">
+</head>
+<body>
+
+<header id="navbar" class="navbar navbar-dark navbar-expand-md">
+    <div class="container-fluid">
+        <a href="/" class="navbar-brand">My Site</a>
+        <!-- Navbar content -->
+    </div>
+</header>
+
+<main id="main">
+    <div class="container-fluid">
+        <div class="row">
+            <article class="col-md-9" id="content">
+                <h1>Welcome</h1>
+                <p>Hello world!</p>
+            </article>
+            
+            <aside class="col-md-3" id="menu">
+                <!-- Sidebar content -->
+            </aside>
+        </div>
+    </div>
+</main>
+
+<footer id="footer">
+    <div class="container-fluid">
+        <p>&copy; 2023 My Site</p>
+    </div>
+</footer>
+
+<!-- Include Bootstrap and Booty JS -->
+<script src="path/to/booty/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="path/to/booty/js/booty.js"></script>
+</body>
+</html>
 ```
 
-### Composer
-Install via Composer to integrate with PHP projects. It automatically pulls Bootstrap and Icons.
-```bash
-composer require hermajan/booty
+## JavaScript Features
+
+Booty includes a small utility script `booty.js` that helps with:
+
+### Active Menu Links
+The `menuActiveLinks(chapter)` function can be used to automatically add the `active` class to navigation links based on the current URL.
+
+```javascript
+// Initialize active links for a specific menu chapter
+menuActiveLinks("default");
 ```
 
----
-
-## ✨ Key Features
-
-*   **Bootstrap 5 Core:** Built on the latest Bootstrap components and utility-first approach.
-*   **Ready-to-use Templates:** Includes pre-configured layouts for **Latte** and **Twig**.
-*   **Icon Library:** Native integration with **Bootstrap Icons**.
-*   **Sass Powered:** Clean SCSS structure with easily overridable variables.
-*   **Modern Utilities:** Custom JS helpers for active link management and more.
-*   **Mobile First:** Fully responsive design that looks great on all devices.
-
----
-
-## 📚 Documentation Guides
-
-Explore the detailed guides to make the most out of Booty.
-
-### Core Concepts
-*   [Usage](Usage.md) – Learn the basic HTML structure and how to include assets.
-*   [Customization](Customization.md) – Deep dive into SCSS variables and tailoring the theme.
-
-### Template Engines
-*   [Latte](Templates/Latte.md) – Using Booty with the Latte template engine (Nette).
-*   [Twig](Templates/Twig.md) – Using Booty with the Twig template engine (Symfony).
-
----
-
-## 🔗 Useful Links
-
-*   [GitHub Repository](https://github.com/hermajan/booty) – Source code and issue tracking.
-*   [npm Package](https://www.npmjs.com/package/@hermajan/booty) – Frontend distribution.
-*   [Packagist Package](https://packagist.org/packages/hermajan/booty) – PHP distribution.
+It looks for elements with IDs following the pattern `#{chapter}-{page}` or `#{chapter}-{anchor}`.
