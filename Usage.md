@@ -1,4 +1,5 @@
-# Usage
+<i id="wiki-icon">🏗️</i>
+<p id="wiki-perex">How to use template.</p>
 
 To use Booty in your project, you need to include the compiled CSS and JS files in your HTML.
 
