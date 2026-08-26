@@ -1,3 +1,4 @@
+<i id="wiki-icon">🏠</i>
 <p id="wiki-perex">Modern, lightweight, and highly customizable HTML/CSS/JS template built on the foundation of <a href="https://getbootstrap.com/">Bootstrap 5</a>.</p>
 
 It provides a clean starting point for developers who want to build responsive websites with ease, offering first-class support for popular PHP template engines.
