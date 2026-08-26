@@ -1,6 +1,5 @@
-# Latte Templates
-
-Booty comes with built-in support for the [Latte template engine](https://latte.nette.org/), making it ideal for PHP projects.
+<i id="wiki-icon">☕</i>
+<p id="wiki-perex">Built-in support for the <a href="https://latte.nette.org/">Latte template engine</a>, making it ideal for PHP projects.</p>
 
 ## Layout File
 
