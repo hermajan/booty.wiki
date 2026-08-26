@@ -1,4 +1,5 @@
-# Customization
+<i id="wiki-icon">⚙️</i>
+<p id="wiki-perex">How to modify the template.</p>
 
 Booty is built with SASS, which makes it very easy to customize. You can change colors, fonts, and dimensions by overriding the default variables.
 
